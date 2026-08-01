@@ -41,12 +41,16 @@
     <finalName>MavenWeb1</finalName>
     <plugins>
       <plugin>
-        <groupId>org.apache.tomcat.maven</groupId>
-        <artifactId>tomcat10-maven-plugin</artifactId>
-        <version>3.0.1</version>
+        <groupId>org.eclipse.jetty.ee10</groupId>
+        <artifactId>jetty-ee10-maven-plugin</artifactId>
+        <version>12.0.15</version>
         <configuration>
-          <port>8080</port>
-          <path>/MavenWeb1</path>
+          <webApp>
+            <contextPath>/MavenWeb1</contextPath>
+          </webApp>
+          <httpConnector>
+            <port>8080</port>
+          </httpConnector>
         </configuration>
       </plugin>
     </plugins>
