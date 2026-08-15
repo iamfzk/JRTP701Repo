@@ -13,8 +13,10 @@
     }
 
     public void m5(){
-        System.out.println("m5() method completed ");
-        System.out.println("end of m5() method sir");
+        int a=10;
+        int b=20;
+        int c=a+b;
+    System.out.println("from deve1:sum is::"+c);
     }
 
     public void m4(){
